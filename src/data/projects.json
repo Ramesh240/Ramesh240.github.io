@@ -1,69 +1,67 @@
 [
   {
     "slug": "forge-os",
-    "name": "ForgeOS — Identity & Skill Progression System",
-    "problem": "Traditional habit trackers focus on checklists, making it hard to connect daily routines to the person you want to become.",
-    "solution": "ForgeOS ties routines to personal identities and turns deliberate actions into votes for who you are becoming, with XP progression, continuity tracking, and Android and web apps.",
-    "outcome": "Web app and Android app available.",
-    "stack": ["Next.js", "Android", "Identity-based habits", "Progression system"],
+    "name": "ForgeOS — Habit & Focus Timer",
+    "problem": "Traditional habit trackers rely on passive checklists, making it hard to overcome starting friction or connect daily routines to long-term identity.",
+    "solution": "An identity-based habit and deep-focus system with a 2-Minute Gateway anti-procrastination timer, non-tracked daily cue habit stacking, Focus Shield (auto-DND & exit lock), Focus Arena friend squads, 4 Android home screen widgets, and offline-first cloud sync.",
+    "outcome": "Live on Google Play (com.forgeos.mastery) and Web.",
+    "stack": ["Android", "Next.js", "Offline-First", "Habit Stacking", "Focus Timer"],
     "links": [
-      { "label": "Open ForgeOS", "href": "https://forge-os-eta-five.vercel.app/" },
-      { "label": "Source on GitHub", "href": "https://github.com/Ramesh240/forge-os" }
+      { "label": "Get on Google Play", "href": "https://play.google.com/store/apps/details?id=com.forgeos.mastery" },
+      { "label": "Open Web App", "href": "https://forge-os-eta-five.vercel.app/" },
+      { "label": "App details", "href": "/apps/forgeos/" }
     ]
   },
   {
-    "slug": "foliant",
-    "name": "Foliant",
-    "problem": "A 400-page PDF is hard to study from on a phone: no chapters, no highlights, and no easy way to revise what you read.",
-    "solution": "Foliant turns any PDF into an interactive reading book with chapter bookmarks, colour highlights, a focus reading mode and flashcard generation. It works offline, as a Progressive Web App and an Android app.",
-    "outcome": "",
-    "stack": ["JavaScript", "PWA", "Service Worker", "IndexedDB", "PDF.js", "Android"],
-    "links": [
-      { "label": "Try the web app", "href": "https://foliant.netlify.app/" },
-      { "label": "Read about the app", "href": "/apps/foliant/" },
-      { "label": "Source on GitHub", "href": "https://github.com/Ramesh240/foliant" }
-    ]
+    "slug": "healthcare-retail-modules",
+    "name": "Enterprise Healthcare Retail Platform",
+    "problem": "A Fortune 50 pharmacy retail platform at Cognizant required high-availability backend modules, legacy server migrations, and zero-downtime database upgrades under heavy daily load.",
+    "solution": "Built resilient ASP.NET Core / MVC REST APIs, EF Core data layers, and React views; led Prod & UAT Windows Server migrations for 2,000+ users, executed an Oracle 19c upgrade, configured Ping Federate (SAML) SSO, and ran Disaster Recovery validation.",
+    "outcome": "Zero post-delivery defects, 20% faster Oracle queries, 100% SLA compliance.",
+    "stack": ["ASP.NET Core", "C#", "EF Core", "React", "SQL Server", "Oracle 19c", "Azure"],
+    "links": []
   },
   {
     "slug": "smart-knowledge-dashboard",
     "name": "Smart Knowledge Dashboard",
-    "problem": "When something breaks in production, engineers lose time hunting across error logs, runbooks and past fixes kept in different places.",
-    "solution": "A GenAI-assisted dashboard that links error logs, runbooks and resolution suggestions through semantic retrieval, designed to cut incident triage time. It began as a vibe-coding prototype and was selected for enterprise development.",
-    "outcome": "Selected for enterprise development.",
-    "stack": ["Generative AI", "Python", "React", "REST APIs", "Cursor AI"],
-    "links": []
-  },
-  {
-    "slug": "healthcare-retail-modules",
-    "name": "Enterprise healthcare retail modules",
-    "problem": "A Fortune 50 healthcare retail client needed pharmacy workflow modules that stay available and correct under heavy daily use.",
-    "solution": "I built resilient REST APIs, automated SQL Server backend services and dynamic React views, and led Prod and UAT migrations for 2,000+ users.",
-    "outcome": "Zero post-delivery defects and 100% SLA compliance.",
-    "stack": ["ASP.NET Core", "C#", "EF Core", "React", "SQL Server", "Azure"],
+    "problem": "When production incidents happen, engineers lose critical time hunting across error logs, migration runbooks, and scattered incident fixes.",
+    "solution": "A GenAI-assisted knowledge retrieval and triage dashboard connecting error logs, runbooks, and resolution patterns—prototyped via vibe coding in Cursor and selected for enterprise development.",
+    "outcome": "Selected for enterprise development at Cognizant.",
+    "stack": ["Generative AI", "LLM Token Optimization", "Python", "React", "REST APIs"],
     "links": []
   },
   {
     "slug": "anki-interview-deck",
-    "name": "Full-stack .NET, React and Azure Anki deck",
-    "problem": "Interview preparation for full-stack .NET roles is scattered across documentation, videos and blog posts, and hard to revise on the move.",
-    "solution": "A curated deck of 390+ mobile-friendly spaced-repetition flashcards covering C#, ASP.NET Core, EF Core, React architecture, Azure infrastructure and SQL performance tuning.",
-    "outcome": "390+ cards, free on GitHub & AnkiWeb.",
-    "stack": [".NET 8", "React", "Azure", "Architecture", "Anki"],
+    "name": "Full-stack .NET, React & Azure Anki Deck",
+    "problem": "Interview preparation for senior full-stack .NET roles is scattered across docs and videos, and default Anki card templates break on phone screens.",
+    "solution": "Engineered a curated 390+ card spaced-repetition deck across 15 modular subdecks covering C#, ASP.NET Core, EF Core, SQL Server, Azure, and React with responsive mobile cards and interview-ready scripts.",
+    "outcome": "390+ cards free on AnkiWeb & GitHub; Pro edition on Gumroad.",
+    "stack": [".NET 8", "React", "Azure", "SQL Server", "Anki"],
     "links": [
-      { "label": "Deck Overview & Pro (₹99)", "href": "/anki/" },
+      { "label": "Deck Overview & Pro", "href": "/anki/" },
       { "label": "GitHub", "href": "https://github.com/Ramesh240/101-preparation-anki-deck" }
     ]
   },
   {
-    "slug": "system-design-interview-prep",
-    "name": "System Design Interview Mastery",
-    "problem": "System design interview prep is usually overwhelming, filled with generic textbook diagrams and lacking realistic verbal answers, scale calculations, and practical .NET/cloud context.",
-    "solution": "A structured 6-day curriculum with 60 high-yield questions, verbal delivery scripts, ASCII architecture blueprints, and an interactive 3D flashcard study engine.",
-    "outcome": "60 questions, 6 days, interactive web portal & roadmap.",
-    "stack": ["System Design", "Distributed Systems", "C# & .NET", "Azure", "Interactive Flashcards"],
+    "slug": "foliant",
+    "name": "Foliant — Offline PDF Reader",
+    "problem": "Studying a 400-page technical PDF on a commute or phone is frustrating without chapter bookmarks, persistent highlights, or active recall tools.",
+    "solution": "Built an offline-first Progressive Web App using plain JavaScript, Service Workers, IndexedDB, and PDF.js with chapter navigation, colour highlights, focus mode, and instant flashcard generation.",
+    "outcome": "Live offline-first PWA on Netlify and open source on GitHub.",
+    "stack": ["JavaScript", "PWA", "Service Worker", "IndexedDB", "PDF.js"],
     "links": [
-      { "label": "Explore System Design", "href": "/system-design/" },
-      { "label": "Roadmap", "href": "/system-design/roadmap/" }
+      { "label": "Try Web App", "href": "https://foliant.netlify.app/" },
+      { "label": "App details", "href": "/apps/foliant/" },
+      { "label": "GitHub", "href": "https://github.com/Ramesh240/foliant" }
     ]
+  },
+  {
+    "slug": "interview-prep-hub",
+    "name": "System Design & DSA Interview Prep",
+    "problem": "Backend interview prep splits theory from implementation, lacking realistic verbal scripts, C# algorithmic walkthroughs, and .NET/Azure trade-off framing.",
+    "solution": "Authored a structured 6-day System Design track (60 high-yield Q&As, ASCII architecture blueprints, capacity calculations) alongside a 50-day C# DSA curriculum—now being separated into a dedicated interactive web app.",
+    "outcome": "60 System Design Q&As + 50-day C# DSA roadmap (standalone web app in progress).",
+    "stack": ["System Design", "DSA in C#", "Distributed Systems", "Azure", "Standalone Web App"],
+    "links": []
   }
 ]

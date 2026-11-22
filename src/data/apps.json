@@ -1,11 +1,64 @@
 [
   {
+    "slug": "forgeos",
+    "name": "ForgeOS",
+    "playTitle": "ForgeOS: Habit & Focus Timer",
+    "packageId": "com.forgeos.mastery",
+    "tagline": "Build your identity one 2-minute vote at a time.",
+    "summary": "An identity-based habit tracker, focus timer, and daily routine system built around behavioral psychology—designed to eliminate starting friction with a 2-Minute Gateway, Non-Tracked Daily Cues, Focus Shield, and Focus Arena.",
+    "status": "Live on Google Play & Web",
+    "category": "Productivity",
+    "schemaCategory": "ProductivityApplication",
+    "operatingSystem": "Android, Web",
+    "features": [
+      {
+        "name": "The 2-Minute Gateway",
+        "text": "Pair every habit with a tiny 2-minute micro-start that locks in your streak and rolls directly into Open-Loop Flow or 25/5m and 50/10m Pomodoro sprints."
+      },
+      {
+        "name": "Habit stacking on daily cues",
+        "text": "Chain habits onto non-tracked daily moments like Wake Up, Coffee, Lunch Break, or Sleep in a chronological Day Routine view—without streak penalties on routine cues."
+      },
+      {
+        "name": "Focus Shield & exit lock",
+        "text": "Automatic System Do Not Disturb, Streak Exit Lock warnings, target chimes, and 100% offline procedural focus soundscapes (Rain, Brown Noise, 40Hz Binaural)."
+      },
+      {
+        "name": "Focus Arena & friend squads",
+        "text": "Compete on universal 7-day deep-focus leaderboards or spin up private 6-character invite squads for Focus Sprints and Streak Duels."
+      },
+      {
+        "name": "Analytics & on-device AI coach",
+        "text": "Free core streaks, 84-day continuity matrix, and Session Vault, plus a privacy-first on-device AI Mastery Coach (Pro) for chronotype and friction insights."
+      },
+      {
+        "name": "4 Android widgets & crafted themes",
+        "text": "Pin Today Checklist (4×3), Compact Streak (2×2), 7-Day Chain (4×2), or Streak Banner widgets, with Obsidian Dark, Daylight Light, and Sepia workspaces."
+      }
+    ],
+    "stack": ["Android", "Next.js", "Offline-First", "Google Sign-In Sync", "Home Screen Widgets", "Procedural Audio"],
+    "links": {
+      "android": "https://play.google.com/store/apps/details?id=com.forgeos.mastery",
+      "web": "https://forge-os-eta-five.vercel.app/",
+      "github": ""
+    },
+    "privacy": {
+      "collectsData": true,
+      "externalUrl": "https://forge-os-eta-five.vercel.app/privacy",
+      "storage": "locally on your device first, with optional Google Sign-In cloud backup and Focus Arena leaderboards",
+      "summary": "ForgeOS works offline-first on your device, with optional Google Sign-In cloud sync and Focus Arena leaderboards. Its AI Mastery Coach runs on-device.",
+      "lastUpdated": "2026-11-22"
+    }
+  },
+  {
     "slug": "foliant",
     "name": "Foliant",
     "tagline": "Turn any PDF into a book you can actually study from.",
     "summary": "Foliant is an offline-first reader that turns a PDF into an interactive book. Read it in chapters, highlight in colour, switch to focus mode, and turn what you read into flashcards.",
-    "status": "Open source, for web (PWA) and Android",
+    "status": "Open source · Web (PWA) & Android",
     "category": "Education",
+    "schemaCategory": "EducationalApplication",
+    "operatingSystem": "Web, Android",
     "features": [
       { "name": "Chapter bookmarks", "text": "Jump between chapters and pick up exactly where you stopped." },
       { "name": "Colour highlights", "text": "Mark what matters in the colours you choose and find it again later." },
@@ -23,6 +76,7 @@
     "privacy": {
       "collectsData": false,
       "storage": "on your device, in the browser's IndexedDB storage",
+      "summary": "Foliant collects zero personal data. Your PDFs, highlights, bookmarks, and flashcards remain stored exclusively on your device in IndexedDB.",
       "lastUpdated": "2026-10-09"
     }
   }

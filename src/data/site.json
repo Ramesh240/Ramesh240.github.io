@@ -2,42 +2,71 @@
   "name": "Ramesh Mangalagiri",
   "url": "https://rameshm.com",
   "role": "Software Engineer",
-  "headline": "I build enterprise .NET, React and Azure software, and apps that make reading and learning easier.",
-  "description": "Portfolio of Ramesh Mangalagiri, a full-stack software engineer with 4+ years of experience in ASP.NET Core, React, SQL Server and Azure, and the maker of Foliant, a PDF-to-book reader.",
+  "headline": "Enterprise .NET, React & Azure engineering — plus shipped Android and offline-first apps.",
+  "description": "Portfolio of Ramesh Mangalagiri — Software Engineer at Cognizant with 4+ years in ASP.NET Core, React, SQL Server and Azure, and maker of ForgeOS on Google Play and Foliant.",
   "email": "rameshmangalagiri33@gmail.com",
   "github": "https://github.com/Ramesh240",
   "linkedin": "https://linkedin.com/in/ramesh-mangalagiri-861b1a1a7",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.forgeos.mastery",
   "location": "Bengaluru, Karnataka, India",
-  "availability": "Open to hybrid and remote roles",
+  "availability": "Open to .NET Backend, ASP.NET Core & Full-Stack (.NET + React) roles · Hybrid & Remote",
+  "targetRoles": [
+    "ASP.NET Core & .NET Backend Development",
+    "Full-Stack Development (.NET + React)",
+    "Azure Cloud Modernization & Production Engineering"
+  ],
   "trackRecord": [
-    { "figure": "4+ years", "text": "building enterprise web applications with C#, ASP.NET Core, React and SQL Server" },
-    { "figure": "2,000+ users", "text": "migrated across Prod and UAT environments with zero post-delivery defects" },
-    { "figure": "100% SLA", "text": "compliance while resolving P1 and P2 production incidents" },
-    { "figure": "20% faster", "text": "database queries after an Oracle 19c upgrade delivered before peak season" }
+    {
+      "figure": "4+ years",
+      "text": "enterprise software engineering at Cognizant across C#, ASP.NET Core, React, SQL Server & Azure"
+    },
+    {
+      "figure": "2,000+ users",
+      "text": "migrated across Production and UAT Windows Server environments with zero post-delivery defects"
+    },
+    {
+      "figure": "100% SLA",
+      "text": "compliance while resolving P1 and P2 production incidents and leading Disaster Recovery validation"
+    },
+    {
+      "figure": "20% faster",
+      "text": "database queries after planning and executing an Oracle 19c upgrade ahead of peak season"
+    }
   ],
   "experience": [
     {
       "role": "Software Engineer",
-      "where": "Fortune 50 healthcare retail client",
-      "when": "2022 to present",
-      "place": "Bengaluru, India",
+      "where": "Cognizant · Fortune 50 Healthcare Retail Platform",
+      "when": "April 2025 – Present",
+      "place": "Bengaluru, Karnataka, India",
       "points": [
-        "Designed modular web modules with ASP.NET Core, Web API, EF Core and SQL Server, following SOLID principles and clean architecture.",
-        "Built responsive React interfaces with Hooks, integrated with ASP.NET Web APIs.",
-        "Led Prod and UAT migrations for 2,000+ users with zero post-delivery defects, and executed an Oracle 19c upgrade that sped up database queries by 20%.",
-        "Implemented single sign-on with Ping Federate (SAML), SSL certificates and DNS configuration across environments.",
-        "Wrote SQL failover scripts that raised operational readiness by 30%, and resolved P1 and P2 incidents while holding 100% SLA compliance.",
-        "Wrote migration runbooks that cut onboarding effort by 40%, and championed GitHub Copilot and AI-assisted workflows."
+        "Developed and maintained enterprise web applications using C#, ASP.NET Core, ASP.NET MVC, Web API, EF Core, React, SQL Server, and Microsoft Azure.",
+        "Led production Windows Server migration initiatives across Prod and UAT for 2,000+ users with zero post-delivery defects.",
+        "Planned and executed an Oracle 19c production database upgrade that improved query performance by 20% ahead of peak season.",
+        "Implemented enterprise single sign-on with Ping Federate (SAML), SSL/TLS certificates, and DNS configuration across environments.",
+        "Led Disaster Recovery testing and production validation, writing SQL failover scripts that raised operational readiness by 30%.",
+        "Resolved critical P1 and P2 production incidents while maintaining 100% SLA compliance, and authored migration runbooks that cut onboarding effort by 40%."
       ]
     },
     {
-      "role": "Full-Stack Development Intern",
-      "where": "Enterprise services team",
-      "when": "2022",
-      "place": "Bengaluru, India",
+      "role": "Jr. Software Engineer",
+      "where": "Cognizant",
+      "when": "July 2022 – April 2025 (2 yrs 10 mos)",
+      "place": "Hyderabad, Telangana, India",
       "points": [
-        "Built core application features with ASP.NET MVC, React, SQL Server, HTML5, CSS3 and JavaScript.",
-        "Worked with senior engineers and QA in Agile sprints to fix UI defects and optimize REST APIs.",
+        "Built modular full-stack web features across ASP.NET Core, Web API, EF Core, React (Hooks), and SQL Server following SOLID principles and clean architecture.",
+        "Supported REST API integrations, backend enhancements, and Agile/Scrum sprint delivery for high-traffic retail pharmacy workflows.",
+        "Championed GitHub Copilot and GenAI-assisted engineering workflows, prototyping internal tools including a Smart Knowledge Dashboard and bulk Excel user provisioning (cutting manual effort by 50%)."
+      ]
+    },
+    {
+      "role": "Software Engineering Intern",
+      "where": "Cognizant",
+      "when": "February 2022 – July 2022 (6 mos)",
+      "place": "Hyderabad, Telangana, India",
+      "points": [
+        "Built core application features with ASP.NET MVC, React, SQL Server, HTML5, CSS3, and JavaScript.",
+        "Collaborated with senior engineers and QA in Agile sprints to resolve UI defects and optimize REST APIs.",
         "Implemented responsive client-side data binding and secure API endpoints."
       ]
     }
@@ -59,15 +88,16 @@
   "education": {
     "degree": "B.Tech, Computer Science and Engineering",
     "school": "R.V.R. & J.C. College of Engineering, Guntur, Andhra Pradesh",
-    "when": "2018 to 2022",
-    "foundations": "Data structures and algorithms, object-oriented programming, computer networks, operating systems and database management systems."
+    "when": "January 2018 – June 2022",
+    "foundations": "Data structures and algorithms, object-oriented programming, computer networks, operating systems, and database management systems."
   },
   "certifications": [
     { "name": "GitHub Copilot: AI Augmented Software Engineer", "by": "Skillspring", "when": "September 2026" },
     { "name": "AZ-204T00: Developing Solutions for Microsoft Azure", "by": "Koenig Solutions, official Microsoft curriculum", "when": "" },
     { "name": "GenAI Intermediate Voyager", "by": "GenAI Academy", "when": "" },
-    { "name": "Vibe Code Hackathon", "by": "Cursor AI", "when": "" },
+    { "name": "Vibe Code Hackathon — Vibe Coded using Cursor", "by": "Cursor AI", "when": "" },
+    { "name": "Database Management Systems", "by": "NPTEL", "when": "" },
     { "name": "Programming in Java", "by": "NPTEL", "when": "" },
-    { "name": "Database Management Systems", "by": "NPTEL", "when": "" }
+    { "name": "Problem Solving Through Programming in C", "by": "NPTEL", "when": "" }
   ]
 }

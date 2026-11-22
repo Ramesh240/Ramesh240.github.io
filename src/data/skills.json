@@ -5,7 +5,7 @@
       { "name": "C# and ASP.NET Core", "context": "Modular web modules and REST APIs on a healthcare retail platform, built to SOLID principles." },
       { "name": "Web API and ASP.NET MVC", "context": "Secure endpoints and server-rendered features, from the internship to production work." },
       { "name": "Entity Framework Core and LINQ", "context": "Data access layers over SQL Server for enterprise modules." },
-      { "name": "Dependency injection and clean architecture", "context": "Layered, testable code that stays easy to change." }
+      { "name": "Multi-language programming (C#, JavaScript, Java, C)", "context": "Production .NET backends paired with React/Next.js frontends and strong algorithmic foundations." }
     ]
   },
   {
@@ -46,15 +46,16 @@
     "group": "Delivery and practice",
     "items": [
       { "name": "Production support", "context": "Resolved P1 and P2 incidents while keeping 100% SLA compliance." },
-      { "name": "Disaster recovery", "context": "SQL failover scripts that raised operational readiness by 30%." },
-      { "name": "Documentation", "context": "Migration runbooks that cut onboarding effort by 40%." },
-      { "name": "Agile and code review", "context": "Sprint work with senior engineers and QA." }
+      { "name": "Code review and analysis", "context": "Thorough pull request reviews focused on correctness, maintainability, edge cases, and query performance." },
+      { "name": "Disaster recovery and validation", "context": "DR testing, production validation, and SQL failover scripts that raised operational readiness by 30%." },
+      { "name": "Documentation and Agile", "context": "Migration runbooks that cut onboarding effort by 40%, alongside sprint delivery with engineering and QA." }
     ]
   },
   {
     "group": "Generative AI",
     "items": [
       { "name": "AI-assisted engineering", "context": "Smart Knowledge Dashboard prototype, selected for enterprise development." },
+      { "name": "LLM token management and cost optimization", "context": "Structuring prompts, context windows, and model routing to keep AI-assisted workflows accurate and cost-efficient." },
       { "name": "Vibe coding with Cursor", "context": "Hackathon prototyping of working systems at speed." }
     ]
   }
